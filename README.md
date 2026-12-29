@@ -12,14 +12,17 @@ full-stack web applications, and data analytics.
 
 ## Featured Projects
 
+Live portfolio: [rinisingh79.github.io](https://rinisingh79.github.io)
+
 | Project | Stack | Highlights |
 |---|---|---|
-| [studentperformanceandattendencedashboard](https://github.com/rinisingh79/studentperformanceandattendencedashboard) | Python, Pandas, Streamlit, Plotly, SQL, Pytest | End-to-end analytics pipeline, modular cleaning helpers, interactive KPI dashboard, and automated unit tests. |
-| [cloudhackathonprject](https://github.com/rinisingh79/cloudhackathonprject) | Next.js, React, Neon PostgreSQL | **CloudWise** — cloud cost estimator, architecture model recommender, and 24-hour elasticity simulator. |
-| [fsd3semesterbackened](https://github.com/rinisingh79/fsd3semesterbackened) | Node.js, JavaScript | Full-stack backend development assignments and API practice. |
-| [Web_Designing_Workshop_II_915](https://github.com/rinisingh79/Web_Designing_Workshop_II_915) | React, Vite, HTML, CSS, JavaScript | Web design experiments including a React + Vite project. |
-| [amazon-clone](https://github.com/rinisingh79/amazon-clone) | HTML, CSS | E-commerce storefront UI layout clone. |
-| [oops](https://github.com/rinisingh79/oops) | C++ | Object-oriented programming and DSA practice problems. |
+| [studentperformanceandattendencedashboard](https://github.com/rinisingh79/studentperformanceandattendencedashboard) | Python, Pandas, Streamlit, Plotly, SQL, Pytest | End-to-end analytics pipeline, schema validator, interactive KPI dashboard, and 27 automated pytest checks. |
+| [cloudhackathonprject](https://github.com/rinisingh79/cloudhackathonprject) | Next.js, React, Neon PostgreSQL | **CloudWise** — cloud cost estimator, architecture model recommender, 24-hour elasticity simulator, and Node.js tests. |
+| [personalexpensetracker](https://github.com/rinisingh79/personalexpensetracker) | HTML5, CSS3, JavaScript, LocalStorage | Responsive expense tracker with edit-in-place, safe CSV export, dark mode, canvas chart, and unit tests. |
+| [fsd3semesterbackened](https://github.com/rinisingh79/fsd3semesterbackened) | Node.js, Express 5 | HTTP student app (XSS-escaped) and validated REST API with unit tests and CI. |
+| [Web_Designing_Workshop_II_915](https://github.com/rinisingh79/Web_Designing_Workshop_II_915) | React, Vite, HTML, CSS, JavaScript | Web design experiments including a searchable React + Vite student directory with grades. |
+| [amazon-clone](https://github.com/rinisingh79/amazon-clone) | HTML, CSS, JavaScript | E-commerce storefront UI layout clone. |
+| [oops](https://github.com/rinisingh79/oops) | C++17 | OOP examples, STL templates, and LeetCode 3568 BFS tests compiled in GitHub Actions. |
 
 ## Currently Focusing On
 
